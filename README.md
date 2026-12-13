@@ -34,6 +34,7 @@ Hunza, Gilgit-Baltistan &nbsp;·&nbsp; arkalibaig@gmail.com
 ```
 arkalibaig@hunza -----------------------------------------------
 . Role .............. BS-AI student and freelance data scientist
+. School ...................... SZABIST Islamabad, Robotics & AI
 . Based in ................... Hunza, Gilgit-Baltistan, Pakistan
 . Stack ........ Python, TensorFlow, scikit-learn, pandas, NumPy
 
@@ -47,6 +48,8 @@ arkalibaig@hunza -----------------------------------------------
 
 - GitHub Stats -------------------------------------------------
 . Repos ..................................................... 13
-. Commits (2026) ........................................... 162
+. Stars ...................................................... 0
+. Followers .................................................. 1
+. Commits (2026) ........................................... 163
 ```
 <!-- STATS:END -->
