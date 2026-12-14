@@ -34,8 +34,9 @@ Hunza, Gilgit-Baltistan &nbsp;·&nbsp; arkalibaig@gmail.com
 ```
 arkalibaig@hunza -----------------------------------------------
 . Role .............. BS-AI student and freelance data scientist
+. School ...................... SZABIST Islamabad, Robotics & AI
 . Based in ................... Hunza, Gilgit-Baltistan, Pakistan
-. Stack ........ Python, TensorFlow, PyTorch, scikit-learn, pandas, NumPy
+. Stack ........ Python, TensorFlow, scikit-learn, pandas, NumPy
 
 - Work ---------------------------------------------------------
 . NLP ........... Burushaski parallel corpus + translation model
@@ -46,6 +47,9 @@ arkalibaig@hunza -----------------------------------------------
 . Email ................................... arkalibaig@gmail.com
 
 - GitHub Stats -------------------------------------------------
-. Repos ..................................................... 13
+. Repos ..................................................... 14
+. Stars ...................................................... 0
+. Followers .................................................. 1
+. Commits (2026) ........................................... 179
 ```
 <!-- STATS:END -->
